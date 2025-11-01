@@ -1,0 +1,27 @@
+    body {
+  background-image: url("IMG_4172.jpeg");
+    background-repeat: repeat-x;
+  background-color: #85c2ff;
+  min-height: 100vh;
+  background-position: center center;
+  background-size: contain
+}
+
+
+/*
+        1. Set the image path 
+    background-image: url('path/to/your/full-image.jpg');
+
+     2. Scale the image to fit entirely within the viewport 
+    background-size: contain; 
+
+     3. Stop the image from tiling 
+    background-repeat: no-repeat; 
+
+     4. Center the image within the empty space 
+    background-position: center center;
+    
+     5. Ensure the body covers the entire viewport 
+    min-height: 100vh;
+}
+*/
