@@ -1,14 +1,28 @@
     body {
-  background-image: url("IMG_4172.jpeg");
+
+
+      background-image: url("IMG_4172.jpeg");
     background-repeat: repeat-x;
-  background-color: #85c2ff;
+  background-color: #ffb1be;
   min-height: 100vh;
   background-position: center center;
-  background-size: contain
+  background-size: cover
+  
 }
 
-
-/*
+h1 {
+  font-family: "Aref Ruqaa", serif;
+  font-weight: 400700;
+  font-size: 50px;
+  font-style: normal; 
+  }
+h2 {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: italic;
+}
+/* 
         1. Set the image path 
     background-image: url('path/to/your/full-image.jpg');
 
