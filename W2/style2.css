@@ -1,0 +1,119 @@
+body {
+  background-color: #ffeeee;
+  font-style: oblique;
+  color: #ffaeae;
+  height: 200px;
+  background-image: url(bgforhw.png);
+  background-image: linear-gradient(to bottom right, rgb(255, 205, 205), rgb(244, 255, 169));
+}
+
+.box {
+  background-color: antiquewhite;
+  width: 300px;
+  height: 100px;
+  font-family: "Arial", sans-serif;
+  font-size: 18px;
+  display: block;
+}
+#one {
+  background-color: rgb(179, 255, 237);
+  box-shadow: 10px 10px 15px 2px rgb(203, 149, 196);
+  position: absolute;
+  /* to use top, bottom, left, right */
+  top: 100px;
+  right: 320px;
+  width: 350px;
+  height: 400px;
+  transition: background-color 1s;
+  transition-delay: 0.5s;
+}
+
+#one:hover {
+  background-color: pink;
+}
+#two {
+  background-color: #9c8aaf;
+  position: relative;
+  box-shadow: 5px 5px 20px rgb(14, 86, 20);
+  /* to use top, bottom, left, right */
+  bottom: -380px; /* or top: 350px; */
+  left: 40px;
+  width: 200px;
+  height: 200px;
+  z-index: 4;
+  rotate: 45deg;
+  /* higher z-index means it will be on top of elements with lower z-index */
+  transition: width 2s, height 1s, background-color 1s;
+}
+#two:active {
+  width: 200px;
+  height: 60px;
+  box-shadow: 5px 5px 20px rgb(255, 255, 255);
+  background-color: rgb(176, 136, 136);
+}
+#three {
+  background-color: #577b28;
+  position: absolute;
+  border: #eaff00 9px double;
+  /* removed from normal document flow and fixed position*/
+  top: 100px;
+  right: 200px;
+  width: 150px;
+  height: 200px;
+  transform: rotate(25deg);
+}
+#four {
+  background-color: #643c3c;
+  position: sticky;
+  top: 50px;
+  left: 500px;
+  width: 200px;
+  height: 350px;
+  transform: rotate(75deg);
+  transition: opacity 0.5s;
+  transition-delay: 0.2s;
+}
+#four:hover {
+  background-color:#d68181
+}
+#four:active {
+  opacity:0;
+}
+#five {
+  background-color: #bc5f5f;
+  border: #4c206b 6px double;
+  position: absolute;
+  right: 50px;
+  z-index: 1;
+}
+#six {
+  background-color: #a7d2ff;
+  width: 120px;
+  height: 200px;
+  position: absolute;
+  top: 400px;
+  left: 400px;
+  z-index: 3;
+  transition: background-color 0.5s, top 2s, left 2s;
+  transition-timing-function: ease-in;
+}
+#six:hover {
+      display: inline-block;
+      background-color: rgb(225, 246, 161);
+      top: 30px;
+      left: 50px;
+}
+#seven {
+  background-color: #ffeded;
+  border: #ff8282 3px dashed;
+  width: 200px;
+  height: 150px;
+  position: relative;
+  /* positioned relative to the nearest positioned ancestor (in this case #six) */
+  top: 0px;
+  left: 0px;
+  transition: background-color 1.5s;
+}
+#seven:active {
+  background-color: #ffffa1;
+}
